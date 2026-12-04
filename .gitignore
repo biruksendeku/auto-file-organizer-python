@@ -24,6 +24,9 @@ dist/
 .coverage.*
 htmlcov/
 
+# Uploaded application data
+uploads/
+
 # Local environment and secrets
 .env
 .env.*
